@@ -1,0 +1,29 @@
+<section id="pantalla-registro" class="pantalla oculta">
+        <div class="contenedor-centro registro-layout">
+            <span class="logo-icono" aria-hidden="true"><svg class="logo-libro" viewBox="0 0 80 80"><use href="#simbolo-libro"/></svg ></span>
+            <div class="registro-intro">
+                <h2>Crea tu cuenta de maestro</h2>
+                <p>Después podrás agregar a tus alumnos.</p>
+            </div>
+            <div class="caja-login caja-registro-docente">
+                <label class="etiqueta-campo" for="reg-nombre">Tu nombre</label>
+                <input type="text" id="reg-nombre" class="input-form" placeholder="Ej. María López" autocomplete="name" maxlength="80">
+                <div class="campos-dobles">
+                    <div>
+                        <label class="etiqueta-campo" for="reg-escuela">Escuela</label>
+                        <input type="text" id="reg-escuela" class="input-form" placeholder="Ej. Benito Juárez" maxlength="60">
+                    </div>
+                    <div>
+                        <label class="etiqueta-campo" for="reg-grupo">Grupo</label>
+                        <input type="text" id="reg-grupo" class="input-form" placeholder="Ej. 1°A" maxlength="60">
+                    </div>
+                </div>
+                <label class="etiqueta-campo" for="reg-correo">Correo</label>
+                <input type="email" id="reg-correo" class="input-form" placeholder="tucorreo@ejemplo.com" autocomplete="email" maxlength="254">
+                <label class="etiqueta-campo" for="reg-pass">Contraseña</label>
+                <input type="password" id="reg-pass" class="input-form" placeholder="8 o más, con mayúscula y número" autocomplete="new-password" maxlength="72">
+                <button class="btn-gigante" type="button" onclick="registrarDocente()">Crear cuenta</button>
+                <button class="btn-texto" type="button" onclick="cambiarPantalla('pantalla-login')">Ya tengo cuenta</button>
+            </div>
+        </div>
+    </section>
